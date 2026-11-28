@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday to my bf saloma lomyyy 🎂</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#ff6fa5;--blush:#ffe3ee;--berry:#a3114a;--cream:#fff7fa;--sun:#ffd54a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:'Quicksand',system-ui,sans-serif;color:var(--berry);background:linear-gradient(160deg,#ffd6e6,#ffeef5 55%,#ffd0e2);overflow-x:hidden;text-align:center}
+.bg{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.float{position:absolute;bottom:-60px;font-size:28px;opacity:.7;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-115vh) rotate(25deg)}}
+section{position:relative;z-index:1;min-height:100vh;display:none;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px;gap:16px}
+section.on{display:flex}
+h1{font-family:'Pacifico',cursive;font-weight:400;font-size:clamp(40px,11vw,76px);line-height:1.15}
+h2{font-family:'Pacifico',cursive;font-weight:400;font-size:clamp(26px,6vw,38px)}
+p.sub{font-size:clamp(16px,4vw,20px);font-weight:700;max-width:420px}
+.btn{font:700 18px 'Quicksand',sans-serif;background:var(--rose);color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;box-shadow:0 6px 0 #d94f87;transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 #d94f87}
+.btn:focus-visible,.chip:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
+.btn.alt{background:#fff;color:var(--berry);box-shadow:0 6px 0 #f3b3cd}
+.age{display:inline-block;background:var(--sun);color:var(--berry);font-weight:700;border-radius:999px;padding:6px 20px;font-size:22px;transform:rotate(-4deg)}
+.panel{background:#fff;border-radius:24px;padding:16px;box-shadow:0 8px 0 #f6bcd3;width:min(420px,100%)}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0 14px}
+.label{font-weight:700;font-size:15px;margin-bottom:4px}
+.chip{font:700 15px 'Quicksand',sans-serif;border:2px solid #f6bcd3;background:var(--cream);color:var(--berry);border-radius:999px;padding:8px 14px;cursor:pointer}
+.chip.sel{background:var(--rose);border-color:var(--rose);color:#fff}
+.swatch{width:36px;height:36px;padding:0;border-radius:50%}
+#cake{width:min(340px,86vw);height:auto;overflow:visible}
+.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flick .35s ease-in-out infinite alternate;transition:opacity .4s,transform .4s}
+.flame.out{opacity:0;transform:scale(.2) translateY(-10px);animation:none}
+@keyframes flick{from{transform:scale(1,1) rotate(-3deg)}to{transform:scale(.88,1.12) rotate(3deg)}}
+#nobtn{transition:left .35s,top .35s,transform .3s}
+.qrow{display:flex;gap:18px;justify-content:center;align-items:center;min-height:70px;flex-wrap:wrap}
+.hearts{font-size:30px;letter-spacing:6px}
+.env{position:relative;width:min(320px,86vw);height:210px;margin-top:30px;cursor:pointer;background:#ff9cc2;border-radius:0 0 16px 16px;box-shadow:0 8px 0 #e57aa5}
+.env .flap{position:absolute;left:0;top:0;width:100%;height:120px;background:#ff80b2;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .6s;z-index:3}
+.env .front{position:absolute;inset:0;background:#ffb3d1;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);border-radius:0 0 16px 16px;z-index:2}
+.env .heart{position:absolute;left:50%;top:92px;transform:translateX(-50%);font-size:34px;z-index:4;transition:opacity .3s}
+.env.open .flap{transform:rotateX(180deg);z-index:1}
+.env.open .heart{opacity:0}
+.hint{font-weight:700;font-size:15px}
+#letter{display:none;background:#fffdf7;border-radius:20px;padding:26px 22px;width:min(480px,92vw);box-shadow:0 10px 0 #f6bcd3;text-align:left;font-size:clamp(16px,4vw,18px);line-height:1.65;animation:pop .6s cubic-bezier(.2,1.4,.4,1)}
+#letter h2{margin-bottom:10px;text-align:center}
+#letter p{margin-bottom:10px}
+#letter .sign{font-family:'Pacifico',cursive;font-size:22px;text-align:right;margin:8px 0 0}
+@keyframes pop{from{transform:translateY(40px) scale(.9);opacity:0}to{transform:none;opacity:1}}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:9}
+section{padding-bottom:150px}
+.bearwrap{position:fixed;right:6px;bottom:4px;z-index:5;display:flex;align-items:flex-end;pointer-events:none}
+.bubble{position:relative;background:#fff;border-radius:18px;padding:9px 13px;font-weight:700;font-size:15px;max-width:min(200px,50vw);margin:0 10px 56px 0;text-align:left;box-shadow:0 4px 0 #f6bcd3;opacity:0;transform:scale(.7);transform-origin:100% 100%;transition:.25s}
+.bubble.show{opacity:1;transform:none}
+.bubble::after{content:"";position:absolute;right:-8px;bottom:12px;border:8px solid transparent;border-left-color:#fff;border-right:0}
+.bear{width:clamp(88px,22vw,120px);height:auto;overflow:visible;animation:bob 1.6s ease-in-out infinite}
+.bear.jump{animation:jump .6s}
+@keyframes bob{50%{transform:translateY(-4px)}}
+@keyframes jump{30%{transform:translateY(-26px) rotate(-6deg)}60%{transform:translateY(0) rotate(5deg)}}
+.armL,.armR{transition:transform .3s}
+.armL{transform-origin:38px 92px;transform:rotate(15deg)}
+.armR{transform-origin:82px 92px;transform:rotate(-15deg)}
+.bear.up .armL{transform:rotate(135deg)}
+.bear.up .armR{transform:rotate(-135deg)}
+.bear.wave .armR{animation:wave .4s ease-in-out infinite alternate}
+@keyframes wave{from{transform:rotate(-105deg)}to{transform:rotate(-150deg)}}
+#nobtn{z-index:8}
+@media (prefers-reduced-motion:reduce){.float,.flame{animation:none}}
+</style>
+</head>
+<body>
+<div class="bg" id="bg"></div>
+<canvas id="confetti"></canvas>
+
+<!-- 1. Welcome -->
+<section id="s0" class="on">
+  <div class="age">16 today!</div>
+  <h1>Happy Birthday,<br><span id="nm"></span> 💗</h1>
+  <p class="sub">I made something special for you. First, let's bake your cake.
+    from your kenzy by too much love
+  </p>
+  <button class="btn" id="start">Let's go 🎂</button>
+</section>
+
+<!-- 2. Cake builder -->
+<section id="s1">
+  <h2>Make your cake</h2>
+  <svg id="cake" viewBox="0 0 300 270" aria-label="Your birthday cake"></svg>
+  <div class="panel">
+    <div class="label">Flavor</div>
+    <div class="row" id="flavors"></div>
+    <div class="label">Frosting</div>
+    <div class="row" id="frosts"></div>
+    <div class="label">Toppings</div>
+    <div class="row" id="tops"></div>
+  </div>
+  <button class="btn" id="tocandles">Add the candles 🕯️</button>
+</section>
+
+<!-- 3. Candles -->
+<section id="s2">
+  <h2>Make a wish...</h2>
+  <svg id="cake2" viewBox="0 0 300 270" style="width:min(340px,86vw);overflow:visible"></svg>
+  <p class="sub" id="wishtxt">Close your eyes, make a wish, then blow out the candles!</p>
+  <button class="btn" id="blow">Blow 💨</button>
+</section>
+
+<!-- 4. Questions -->
+<section id="s3">
+  <div class="hearts">💗💗💗</div>
+  <h2 id="q"></h2>
+  <div class="qrow" id="qrow">
+    <button class="btn" id="yes">Yes 💖</button>
+    <button class="btn alt" id="nobtn">No</button>
+  </div>
+</section>
+
+<!-- 5. Letter -->
+<section id="s4">
+  <div class="env" id="env" role="button" tabindex="0" aria-label="Open the envelope">
+    <div class="flap"></div><div class="front"></div><div class="heart">💌</div>
+  </div>
+  <p class="hint" id="hint">Tap the envelope to open it</p>
+  <div id="letter"></div>
+  <button class="btn alt" id="replay" style="display:none">Play again 🎀</button>
+</section>
+
+<div class="bearwrap"><div class="bubble" id="bubble"></div>
+<svg class="bear" id="bear" viewBox="0 0 120 142" aria-hidden="true">
+<ellipse cx="60" cy="108" rx="28" ry="25" fill="#c98a58"/><ellipse cx="60" cy="113" rx="16" ry="15" fill="#f1d1ae"/>
+<circle cx="42" cy="132" r="10" fill="#b9794a"/><circle cx="78" cy="132" r="10" fill="#b9794a"/>
+<ellipse class="armL" cx="38" cy="108" rx="9" ry="17" fill="#b9794a"/><ellipse class="armR" cx="82" cy="108" rx="9" ry="17" fill="#b9794a"/>
+<circle cx="28" cy="26" r="12" fill="#b9794a"/><circle cx="28" cy="26" r="6" fill="#f1d1ae"/>
+<circle cx="92" cy="26" r="12" fill="#b9794a"/><circle cx="92" cy="26" r="6" fill="#f1d1ae"/>
+<circle cx="60" cy="56" r="38" fill="#c98a58"/><ellipse cx="60" cy="70" rx="16" ry="12" fill="#f1d1ae"/>
+<ellipse cx="60" cy="64" rx="5.5" ry="4" fill="#3b2314"/>
+<path d="M50 90 l10 6 l10 -6 v12 l-10 -6 l-10 6z" fill="#ff6fa5"/>
+<g transform="rotate(-10 60 24)"><polygon points="60,0 44,26 76,26" fill="#ff6fa5"/><path d="M52 14 l16 0 M48 21 l24 0" stroke="#fff" stroke-width="3"/><circle cx="60" cy="2" r="4.5" fill="#ffd54a"/></g>
+<g id="bface"></g></svg></div>
+
+<script>
+/* ======== EDIT THESE ======== */
+const NAME = "Salma💗"; // <- put the birthday person's name here
+const AGE = 16;
+const FROM = "Your best friend kenzy hany💕"; // <- put your name here
+const MESSAGE = [
+  "Happy birthday, my love! Every year and you're well. 🎂",
+  "I love you so much, and you're the best friend I could ever ask for, at school and in everything else.",
+  "I love every memory we've made together, and I'm so happy we're friends. I'm so glad I met you.",
+  "You're the first person I turn to when I need something or some advice, and you always help me.",
+  "And not to forget your sweet words and the way you treat me like a little baby, because you're just so cute!",
+  "I hope we stay best friends forever. 💕"
+];
+const QUESTIONS = [
+  "Will you be my best friend forever?",
+  "Will you be my study partner forever?",
+  "Do you love me so so so so much?"
+];
+/* ============================ */
+
+const $ = id => document.getElementById(id);
+document.title = `Happy Birthday ${NAME}!`;
+$('nm').textContent = NAME;
+
+/* floating background */
+const emojis = ['💗','🎈','✨','🌸','💖','🎀'];
+for (let i = 0; i < 16; i++) {
+  const e = document.createElement('div');
+  e.className = 'float';
+  e.textContent = emojis[i % emojis.length];
+  e.style.left = Math.random() * 100 + '%';
+  e.style.fontSize = 20 + Math.random() * 24 + 'px';
+  e.style.animationDuration = 9 + Math.random() * 10 + 's';
+  e.style.animationDelay = -Math.random() * 14 + 's';
+  $('bg').appendChild(e);
+}
+
+/* sound effects (no files needed) */
+let ac;
+function tone(freq, start, dur, type = 'sine', vol = .15) {
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    const o = ac.createOscillator(), g = ac.createGain();
+    o.type = type; o.frequency.value = freq;
+    const t = ac.currentTime + start;
+    g.gain.setValueAtTime(vol, t);
+    g.gain.exponentialRampToValueAtTime(.001, t + dur);
+    o.connect(g); g.connect(ac.destination);
+    o.start(t); o.stop(t + dur);
+  } catch (e) {}
+}
+const sfx = {
+  pop: () => { tone(520, 0, .1, 'triangle'); tone(780, .06, .12, 'triangle'); },
+  select: () => tone(660, 0, .08, 'square', .06),
+  blow: () => { for (let i = 0; i < 8; i++) tone(180 - i * 12, i * .05, .08, 'sawtooth', .04); },
+  tada: () => [523, 659, 784, 1047].forEach((f, i) => tone(f, i * .11, .3, 'triangle', .14)),
+  open: () => { tone(880, 0, .15); tone(1175, .1, .25); },
+  boing: () => { tone(300, 0, .1, 'sine'); tone(200, .08, .15, 'sine'); }
+};
+
+/* teddy bear */
+const E = {
+  dot: (x, y) => `<circle cx="${x}" cy="${y}" r="4.2" fill="#3b2314"/><circle cx="${x + 1.4}" cy="${y - 1.5}" r="1.4" fill="#fff"/>`,
+  wide: (x, y) => `<circle cx="${x}" cy="${y}" r="6.5" fill="#fff"/><circle cx="${x}" cy="${y}" r="3.6" fill="#3b2314"/>`,
+  shut: (x, y) => `<path d="M${x - 5} ${y + 2} q5 -8 10 0" fill="none" stroke="#3b2314" stroke-width="2.6" stroke-linecap="round"/>`,
+  love: (x, y) => `<path d="M${x} ${y + 6} C${x - 11} ${y - 1} ${x - 6} ${y - 9} ${x} ${y - 3} C${x + 6} ${y - 9} ${x + 11} ${y - 1} ${x} ${y + 6}Z" fill="#ff2e74"/>`
+};
+const ln = d => `<path d="${d}" fill="none" stroke="#3b2314" stroke-width="2.4" stroke-linecap="round"/>`;
+const M = {
+  smile: ln('M52 73 q8 8 16 0'), sad: ln('M52 79 q8 -8 16 0'),
+  open: '<ellipse cx="60" cy="77" rx="5" ry="6" fill="#7a2c2c"/>',
+  blow: '<circle cx="60" cy="76" r="3.5" fill="#7a2c2c"/>',
+  laugh: '<path d="M49 71 q11 18 22 0Z" fill="#7a2c2c"/><path d="M54 79 q6 -5 12 0 q-6 5 -12 0" fill="#ff8aa0"/>'
+};
+const MOODS = {
+  happy: [E.dot, E.dot, 'smile'], wow: [E.wide, E.wide, 'open'], love: [E.love, E.love, 'smile'],
+  laugh: [E.shut, E.shut, 'laugh'], sad: [E.dot, E.dot, 'sad', 'tear'], wink: [E.dot, E.shut, 'smile'], blow: [E.shut, E.shut, 'blow', 'puff']
+};
+function face(m) {
+  const [a, b, mo, ex] = MOODS[m], r = ex === 'puff' ? 10 : 5;
+  let s = `<circle cx="38" cy="66" r="${r}" fill="#ff9cb5" opacity=".6"/><circle cx="82" cy="66" r="${r}" fill="#ff9cb5" opacity=".6"/>` + a(47, 52) + b(73, 52) + M[mo];
+  if (ex === 'tear') s += ln('M40 46 L52 42 M80 46 L68 42') + '<path d="M43 60 q-3 7 0 9 q3 -2 0 -9Z" fill="#6fd0ff"/>';
+  return s;
+}
+const bearEl = $('bear'), bub = $('bubble');
+let bt, bj;
+const pick = a => a[Math.floor(Math.random() * a.length)];
+function say(t, mood = 'happy', arms = '') {
+  $('bface').innerHTML = face(mood);
+  bearEl.setAttribute('class', 'bear ' + arms + ' jump');
+  bub.textContent = t; bub.classList.add('show');
+  clearTimeout(bj); bj = setTimeout(() => bearEl.classList.remove('jump'), 600);
+  clearTimeout(bt); bt = setTimeout(() => bub.classList.remove('show'), 5500);
+}
+const FSAY = {
+  'Vanilla': ['Vanilla? Classic. I approve. 🧸', 'happy'], 'Chocolate': ['Chocolate!! I am drooling 🤤', 'love'],
+  'Strawberry': ['Strawberry, so pink, so you! 💗', 'love'], 'Red velvet': ['Red velvet? Fancy fancy! 😎', 'wink']
+};
+const QSAY = ['Say yes. I am watching you. 👀', 'Study partner for life. No pressure. 📚', 'Be honest. (The answer is yes.)'];
+say(`Hiii ${NAME}! I'm the party bear. Happy birthday! 🎉`, 'happy', 'wave');
+
+/* screens */
+function go(n) {
+  document.querySelectorAll('section').forEach(s => s.classList.remove('on'));
+  $('s' + n).classList.add('on');
+  window.scrollTo(0, 0);
+}
+
+/* ---- cake ---- */
+const FLAVORS = { 'Vanilla': '#f6dfb8', 'Chocolate': '#7a4a35', 'Strawberry': '#f7a1bb', 'Red velvet': '#b3263d' };
+const FROSTS = { 'Pink': '#ff8fb8', 'White': '#ffffff', 'Lavender': '#c9a7ff', 'Mint': '#9be3c9', 'Peach': '#ffc4a3' };
+const TOPS = { 'Sprinkles': '' };
+const state = { flavor: 'Strawberry', frost: 'Pink', tops: new Set(['Sprinkles']) };
+
+function chips(boxId, items, isSel, onPick, swatch) {
+  const box = $(boxId); box.innerHTML = '';
+  Object.keys(items).forEach(k => {
+    const b = document.createElement('button');
+    b.className = 'chip' + (swatch ? ' swatch' : '') + (isSel(k) ? ' sel' : '');
+    if (swatch) { b.style.background = items[k]; b.style.borderColor = isSel(k) ? '#a3114a' : '#f6bcd3'; b.setAttribute('aria-label', k); }
+    else b.textContent = k;
+    b.onclick = () => { sfx.select(); onPick(k); build(); };
+    box.appendChild(b);
+  });
+}
+
+function layer(id, x, y, w, h, c, f) {
+  const n = Math.round(w / 28), sw = w / n;
+  let p = `M${x} ${y - 2} H${x + w} V${y + 12}`;
+  for (let i = 0; i < n; i++) p += ` q${-sw / 2} ${i % 2 ? 30 : 20} ${-sw} 0`;
+  return `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14"/></clipPath>
+  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="${c}"/>
+  <path d="${p}Z" fill="${f}" clip-path="url(#${id})"/>`;
+}
+function cakeSVG(withCandles) {
+  const c = FLAVORS[state.flavor], f = FROSTS[state.frost], k = withCandles ? 'b' : 'a';
+  let s = `<ellipse cx="150" cy="250" rx="135" ry="14" fill="#f6bcd3"/><ellipse cx="150" cy="244" rx="125" ry="12" fill="#fff"/>`;
+  s += layer('c1' + k, 40, 165, 220, 78, c, f) + layer('c2' + k, 70, 105, 160, 62, c, f);
+  if (state.tops.has('Sprinkles')) {
+    const cols = ['#ff4f93', '#ffd54a', '#6fd0ff', '#7be0a5', '#fff'];
+    const sp = (n, x0, w, y0, h) => { for (let i = 0; i < n; i++) {
+      const x = x0 + (i * 53) % w, y = y0 + (i * 37) % h;
+      s += `<rect x="${x}" y="${y}" width="9" height="3.5" rx="2" fill="${cols[i % 5]}" transform="rotate(${(i * 47) % 180} ${x} ${y})"/>`; } };
+    sp(22, 80, 130, 109, 14); sp(34, 50, 200, 169, 14);
+  }
+  if (withCandles) {
+    const cc = ['#fff', '#ff9cc2', '#ffd54a'];
+    for (let i = 0; i < 16; i++) {
+      const x = 84 + i * 8.8;
+      s += `<rect x="${x - 2.5}" y="80" width="5" height="28" rx="2" fill="${cc[i % 3]}"/>
+      <g class="flame"><path d="M${x} 62 q5 8 0 15 q-5 -7 0 -15Z" fill="#ffb300"/><path d="M${x} 69 q2.5 4 0 8 q-2.5 -4 0 -8Z" fill="#fff4b0"/></g>`;
+    }
+  }
+  return s;
+}
+function build() {
+  chips('flavors', FLAVORS, k => k === state.flavor, k => { state.flavor = k; say(FSAY[k][0], FSAY[k][1]); });
+  chips('frosts', FROSTS, k => k === state.frost, k => { state.frost = k; say(pick(['Ooh, fancy frosting! 😍', 'That color is so you.', 'Can I lick the bowl? Asking for a bear.']), 'wow'); }, true);
+  chips('tops', TOPS, k => state.tops.has(k), k => { if (state.tops.has(k)) { state.tops.delete(k); say('No sprinkles?? Who hurt you? 😢', 'sad'); } else { state.tops.add(k); say('Sprinkles = extra happiness!', 'laugh', 'up'); } });
+  $('cake').innerHTML = cakeSVG(false);
+}
+build();
+
+$('start').onclick = () => { sfx.pop(); go(1); say("Let's bake! I'm the official taste tester 😋", 'wow', 'up'); };
+$('tocandles').onclick = () => { sfx.pop(); $('cake2').innerHTML = cakeSVG(true); go(2); say('Make a wish! Mine is... all of the cake.', 'wink'); };
+
+/* ---- blow out + confetti ---- */
+const cv = $('confetti'), cx = cv.getContext('2d');
+let parts = [], running = false;
+function sizeCv() { cv.width = innerWidth; cv.height = innerHeight; }
+addEventListener('resize', sizeCv); sizeCv();
+function burst() {
+  const cols = ['#ff6fa5', '#ffd54a', '#6fd0ff', '#b79cff', '#7be0a5', '#fff'];
+  for (let i = 0; i < 150; i++) parts.push({
+    x: innerWidth / 2, y: innerHeight * .45,
+    vx: (Math.random() - .5) * 16, vy: -Math.random() * 15 - 3,
+    s: 6 + Math.random() * 6, r: Math.random() * 6, vr: (Math.random() - .5) * .4,
+    c: cols[i % cols.length], life: 160 + Math.random() * 60
+  });
+  if (!running) { running = true; tick(); }
+}
+function tick() {
+  cx.clearRect(0, 0, cv.width, cv.height);
+  parts = parts.filter(p => p.life > 0);
+  parts.forEach(p => {
+    p.vy += .35; p.x += p.vx; p.y += p.vy; p.vx *= .99; p.r += p.vr; p.life--;
+    cx.save(); cx.translate(p.x, p.y); cx.rotate(p.r);
+    cx.fillStyle = p.c; cx.globalAlpha = Math.min(1, p.life / 40);
+    cx.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2); cx.restore();
+  });
+  if (parts.length) requestAnimationFrame(tick); else { running = false; cx.clearRect(0, 0, cv.width, cv.height); }
+}
+$('blow').onclick = function () {
+  sfx.blow(); say('Pffffff... 💨', 'blow');
+  document.querySelectorAll('#cake2 .flame').forEach(f => f.classList.add('out'));
+  this.disabled = true;
+  setTimeout(() => {
+    sfx.tada(); burst(); say(pick(['Woohoo! Wish sent! 🎉', 'Did you wish for me to get a slice? Asking for a bear.']), 'laugh', 'up');
+    $('wishtxt').textContent = `Yay! Your wish is on its way, ${NAME}! 🎉`;
+    this.style.display = 'none';
+    const n = document.createElement('button');
+    n.className = 'btn'; n.textContent = 'Next 💌';
+    n.onclick = () => { sfx.pop(); qi = 0; showQ(); go(3); };
+    $('s2').appendChild(n);
+  }, 700);
+};
+
+/* ---- questions ---- */
+let qi = 0, dodges = 0;
+const no = $('nobtn');
+function showQ(quiet) {
+  $('q').textContent = QUESTIONS[qi];
+  if (!quiet) say(QSAY[qi], 'wink');
+  dodges = 0; moves = 0;
+  no.style.position = ''; no.style.left = ''; no.style.top = ''; no.style.transform = ''; no.textContent = 'No';
+}
+let moves = 0;
+function moveNo() {
+  moves++;
+  no.style.position = 'fixed';
+  no.style.transform = `scale(${Math.max(.3, 1 - moves * .07)})`;
+  no.style.left = Math.max(10, Math.random() * (innerWidth - no.offsetWidth - 20)) + 'px';
+  no.style.top = Math.max(10, Math.random() * (innerHeight - no.offsetHeight - 20)) + 'px';
+  no.textContent = moves > 8 ? 'Just say yes 💗' : moves > 4 ? 'Too slow!' : 'No';
+}
+function dodge(e) {
+  if (e) e.preventDefault();
+  sfx.boing(); dodges++;
+  say(dodges > 3 ? 'Hahaha it escaped AGAIN!' : pick(['Hey! Be nice to the button! 😭', 'Nooo, why chase it?', 'It has feelings too! 💔']), dodges > 3 ? 'laugh' : 'sad');
+  moveNo();
+}
+setInterval(() => { if ($('s3').classList.contains('on')) moveNo(); }, 1000);
+no.addEventListener('mouseenter', dodge);
+no.addEventListener('touchstart', dodge, { passive: false });
+no.addEventListener('click', dodge);
+$('yes').onclick = () => {
+  sfx.pop(); burst(); no.textContent = 'No';
+  if (qi < QUESTIONS.length - 1) {
+    say(pick(['Yaaay!! 💗', 'I knew it!', 'Best answer ever!']), 'love', 'up');
+    qi++; showQ(true); const cur = qi; setTimeout(() => { if (qi === cur) say(QSAY[qi], 'wink'); }, 1500);
+  } else { sfx.tada(); go(4); say('Open it, open it! 💌', 'wow', 'up'); }
+};
+
+/* ---- letter ---- */
+function openEnv() {
+  const env = $('env');
+  if (env.classList.contains('open')) return;
+  sfx.open(); say('Aww, happy bear tears 😭💗', 'love', 'up'); env.classList.add('open'); $('hint').style.display = 'none';
+  setTimeout(() => {
+    env.style.display = 'none';
+    const L = $('letter');
+    L.innerHTML = `<h2>Dear ${NAME},</h2>` + MESSAGE.map(m => `<p>${m}</p>`).join('') + `<p class="sign">${FROM} 💗</p>`;
+    L.style.display = 'block';
+    $('replay').style.display = '';
+    sfx.tada(); burst();
+  }, 650);
+}
+$('env').onclick = openEnv;
+$('env').onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openEnv(); } };
+$('replay').onclick = () => location.reload();
+</script>
+</body>
+</html>
